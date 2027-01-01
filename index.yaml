@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   openclaw-helm:
   - apiVersion: v2
+    appVersion: 2026.12.27
+    created: "2027-01-01T20:43:40.433822893Z"
+    description: OpenClaw AI Agent (custom chart without chromium)
+    digest: 512082456cc51e8945a431a343f404f8905b4ffa154e2c30f8f79a4c2355354e
+    name: openclaw-helm
+    type: application
+    urls:
+    - https://github.com/thepagent/openclaw-helm/releases/download/openclaw-helm-1.5.106/openclaw-helm-1.5.106.tgz
+    version: 1.5.106
+  - apiVersion: v2
     appVersion: 2026.12.26
     created: "2027-01-01T12:20:31.280899319Z"
     description: OpenClaw AI Agent (custom chart without chromium)
@@ -1121,4 +1131,4 @@ entries:
     urls:
     - https://github.com/thepagent/openclaw-helm/releases/download/openclaw-helm-1.3.11/openclaw-helm-1.3.11.tgz
     version: 1.3.11
-generated: "2027-01-01T12:20:31.28124846Z"
+generated: "2027-01-01T20:43:40.434180986Z"
